@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Vibe 视频"
+  short_description: "3D explainer videos, cinematic direction, native typography and frame-exact editing"
+  default_prompt: "Use $3d-vibe-video to turn my script into a source-grounded 16:9 3D knowledge explainer with natural narration, accurate objects, expressive 3D character actions, native 3D text, music, sound effects and large mobile-readable subtitles."
