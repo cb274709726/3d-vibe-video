@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "3D Vibe Video"
+message: "If you reference this workflow, cite the repository."
+type: software
+authors:
+  - family-names: "cb274709726"
+repository-code: "https://github.com/cb274709726/3d-vibe-video"
+url: "https://github.com/cb274709726/3d-vibe-video"
+version: "1.0.0"
+keywords:
+  - agent skills
+  - 3d explainer video
+  - 3d typography
+  - cinematic motion graphics
+  - frame accurate video editing
+abstract: "A portable AI agent skill for source-grounded 3D knowledge explainers, animated characters and actions, native 3D typography, narration-synchronized editing and playback verification."
