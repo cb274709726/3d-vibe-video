@@ -1,0 +1,12 @@
+# Native 3D text and numbers — no cards or leader lines
+
+1. Match the noun or numeric fact to the correct object. A legislature tally belongs near its actual voting screen, an HBM label belongs on or beside the memory stack, and a 4→1 comparison belongs in corresponding model positions.
+2. Generate true contour-based text meshes: font outlines, triangulated faces and holes, back faces, extruded side walls. Use a readable CJK-capable font for Chinese. Set moderate extrusion depth (start around 0.07–0.15 em; larger figures can be thicker), softened visual edges, and physically sensible highlights. Do not fake depth with rectangular floating cards.
+3. Set the model origin and rotation once in scene coordinates. Put text on walls, rails, device housings, the table surface, or beside objects where space permits. For moving components, inherit the relevant rigid transform. Orient upright letters toward a sensible viewpoint at the shot midpoint **once** and retain the world-space pose as the camera moves. Avoid screen-space chasing.
+4. Use the same projection, camera, depth buffer, and light direction as the scene. Check front and side faces, occlusion and depth test. Composite a true 3D render pass over an existing approved render if useful; do not claim the base scene was re-rendered if it was not. No labels clipping at frame edges or hidden behind important objects. Let geometry move naturally out of view or fade as necessary.
+5. Use contrast specific to the scene: deep navy/charcoal letters on light surfaces; ivory, muted gold or teal on dark surfaces. Prioritize figures, then a brief semantic label. Keep Chinese strokes readable and avoid thick extrusion that makes them overlap. Important data must be exact and sourced. Text reveal should track narration without fake intermediate statistics.
+6. Recheck keyframes at start/middle/end and mobile size. The final camera must reveal the whole meaningful label while it is speaking. Do not let large type obstruct the focal mechanism, nor overlap bottom subtitles.
+
+Example: if the sample reports 331 yes, 0 no and 101 not voting, create individual extruded meshes of those numbers and labels with green/gold/neutral colors on a rail next to the vote panel, no rectangular nameplates. The numbers are illustrative of the verified result, not invented roll-call animation.
+
+The optional `scripts/extrude_text.py` writes genuine OBJ geometry from a supplied licensed font. It is a tool for obtaining mesh assets, not a full scene renderer. Import, place, light and animate in any 3D renderer.
