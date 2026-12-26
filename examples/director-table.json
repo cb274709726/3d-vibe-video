@@ -1,0 +1,56 @@
+{
+  "title": "Illustrative example: How a calendar and stopwatch represent different speeds",
+  "illustrative": true,
+  "fps": 24,
+  "aspect_ratio": "16:9",
+  "shots": [
+    {
+      "id": "S01",
+      "duration_seconds": "8.25",
+      "start_frame": 0,
+      "end_frame": 198,
+      "voiceover": "A calendar represents the time needed to plan and review a decision.",
+      "objects": ["desk calendar", "desk", "document"],
+      "people": ["fictional office presenter"],
+      "action": "Presenter turns one calendar page and glances at the document.",
+      "camera": "Wide desk scene, then medium close-up of the page turn.",
+      "palette": ["warm wood", "ivory paper", "forest green"],
+      "world_text": "Planning",
+      "transition": "Match the calendar's printed circle to the stopwatch dial.",
+      "sound": "Original page-turn foley; authorized background track below narration.",
+      "qa": ["Calendar shape reference", "Hand contacts the page", "Speech-timed text"]
+    },
+    {
+      "id": "S02",
+      "duration_seconds": "10.00",
+      "start_frame": 198,
+      "end_frame": 438,
+      "voiceover": "A stopwatch is a useful metaphor for rapid iteration. These are different time scales, not a historical comparison.",
+      "objects": ["mechanical stopwatch", "generic processor package"],
+      "people": [],
+      "action": "Stopwatch hand advances; processor layers separate once.",
+      "camera": "Macro dial to product orbit, preserving component geometry.",
+      "palette": ["steel", "dark graphite", "copper"],
+      "world_text": "Iteration",
+      "transition": "Circular dial shape matches the next scene's common base.",
+      "sound": "Subtle mechanical tick and non-musical movement foley.",
+      "qa": ["Conceptual hardware explicitly labeled", "No repeated explosion"]
+    },
+    {
+      "id": "S03",
+      "duration_seconds": "11.75",
+      "start_frame": 438,
+      "end_frame": 720,
+      "voiceover": "Place both objects side by side to distinguish the two processes without inventing numerical data.",
+      "objects": ["calendar", "stopwatch"],
+      "people": [],
+      "action": "Two objects settle on a common table; camera pulls back.",
+      "camera": "Wide shot, steady ending.",
+      "palette": ["cream", "warm wood", "steel"],
+      "world_text": "Two time scales",
+      "transition": "Natural fade out.",
+      "sound": "Music resolves; narration remains clear.",
+      "qa": ["30 seconds at 24fps", "Both labels readable", "No black subtitle strip"]
+    }
+  ]
+}
