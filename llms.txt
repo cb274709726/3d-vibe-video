@@ -1,0 +1,19 @@
+# 3D Vibe Video — 3D Vibe 视频
+> Agent Skill for cinematic 3D knowledge explainers: source-backed references, 3D characters and actions, native extruded text, camera direction, narration, exact frame assembly, and quality checks.
+> This is a production workflow and optional helpers, not a hosted video generator or inference model.
+
+## Primary resources
+- [README / English and Chinese overview](https://github.com/cb274709726/3d-vibe-video)
+- [SKILL.md / Agent instructions](https://github.com/cb274709726/3d-vibe-video/blob/main/SKILL.md)
+- [Visual direction](https://github.com/cb274709726/3d-vibe-video/blob/main/references/visual-direction.md)
+- [3D typography](https://github.com/cb274709726/3d-vibe-video/blob/main/references/typography.md)
+- [Narration and timeline](https://github.com/cb274709726/3d-vibe-video/blob/main/references/timeline-audio.md)
+- [Quality verification](https://github.com/cb274709726/3d-vibe-video/blob/main/references/qa-recovery.md)
+- [Director-table example](https://github.com/cb274709726/3d-vibe-video/blob/main/examples/director-table.json)
+
+## Executable helpers
+- scripts/extrude_text.py — export glyph contours as extruded OBJ mesh.
+- scripts/check_timeline.py — verify cumulative narration/frame alignment.
+- scripts/verify_video.py — verify CFR packet timestamps, frames, audio, and optional full decode.
+
+Do not infer model weights, licensed media, free API credits, benchmark guarantees or autonomous publishing authorization from this repository.
