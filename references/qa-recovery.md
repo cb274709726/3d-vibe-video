@@ -5,11 +5,16 @@
 - Art: enough 3D detail to explain the narrated content; distinct palette per scene. Check characters and action against narration, clothing, faces, pose, gaze, hands, expression, and lip sync when applicable.
 - 3D typography: mesh faces and side walls exist; source factual figures are correct; text placed in world-space, naturally occluded; no extruded-box callout cards, leader lines or black subtitle bars. Check short lines with readable large subtitles on mobile.
 - Editing: varied purposeful shots, no unwanted replay, no continuity breaks. Preserve approved shot states/timing on revisions.
-- Audio: actual non-silent AAC track, human intelligibility and clear phrasing; music/foley aligned, no excessive volume.
-- Output: 16:9, expected resolution, 24fps (or user override); H.264/AAC and full expected duration, no blank/duplicate frames at seams.
+- Evidence QA: direct news, filings, legal/policy excerpts and original research figures/tables only when justifying claims. Review actual source date/page/URL, full figure axes and caveats, subtitle-safe placement, and a clear distinction between editorial annotations and original content. Reject generic stock/person/object/scene photo cutouts. For long projects preview a mid-film story beat and an evidence-heavy beat before batch render. Review actual screenshots at normal speed.
+- Rhythm review. Compare each planned [hold and release](rhythm.md) with the preceding and following shots at playback speed. Check what keeps moving or sounding, whether subtitles spoil the reveal, whether the intended action lands on the cue and whether the next beat recovers. Test picture and sound separately where available. Log failed cues, make local fixes and replay the surrounding passage.
+- Audio. For sound-bearing work, check the actual AAC track, intelligible phrasing and controlled levels. Separate intended rests on specific tracks from unintended silence. Honor intentionally silent briefs.
+- Five-layer asset QA: compare geometry, material, object-space micro-detail/LOD, lighting and contacts with the planned asset register; inspect temporal shimmer, black blocks from shaders/postprocess, mechanical interpenetration and particle/fluid continuity. Run check_asset_design.py --stage final on the actual review, not illustrative data.
+- Output: 16:9, expected resolution, planned CFR (60fps preferred for native pure CGI; H3 actual source cadence and any conversions disclosed); H.264 and AAC when in scope, full expected duration, no unintended blanks or repeated frames at seams. Check authored holds against their intended duration.
 
 ## Frame-exact assembly
-Render numbered clips to temporary outputs, validate frame count, then atomically rename. On resume, skip only validated clips. Keep both source media and project manifests.
+For a locked timeline with planned holds, run `python scripts/check_timeline.py director-table.json --require-rhythm`. Recheck the cues after trims or narration changes. For an intentionally video-only export, add `--no-audio` to the video verifier. A pause, music rest or voice-only track still requires the regular audio check.
+
+Render numbered clips to temporary outputs, validate frame count, then atomically rename. Preserve a clean captioned master and an independent evidence register plus transparent full-canvas evidence overlays; use the [documentary workflow](evidence-documentary.md) to revise just those windows, stream-copy locked audio and verify its payload. On resume, skip only validated clips. Keep both source media and project manifests.
 - `ffprobe -v error -show_streams -show_format -of json output.mp4` verifies dimensions, codecs, measured duration and frame metadata.
 - `ffmpeg -v error -xerror -i output.mp4 -f null -` checks full decode.
 - `python scripts/verify_video.py output.mp4 --fps 24 --duration 240 --decode` checks the packet timestamp grid, actual stream counts, duration and fully decodes. For visual-only revision `--audio-reference prior.mp4` compares the encoded audio payload hash.
@@ -19,3 +24,6 @@ Render numbered clips to temporary outputs, validate frame count, then atomicall
 
 ## Review before delivery
 Create a contact sheet at least one representative frame per shot and additional frames near transitions, on-screen text and action. Watch/listen as capabilities allow; report honestly which tests were performed. Correct the relevant shot, not unrelated assets. User-facing progress should show real finished segment counts/actual preview files, never planned numbers as completion. Preserve checkpoints and source projects so later revisions are targeted.
+
+## Mandatory pre-generation checks and final audit boundary
+Run [G0/G1/G2 preproduction gates](preproduction-gates.md) before authoring, TTS and bulk rendering respectively. QA starts with the approved storyboard, measured speech and actual representative sample outputs: review all visual families globally, semantic question/reveal/turning-point timing, and verbatim subtitle coverage before rendering all shots. Before final delivery review the actual full timeline rather than treating previews or the structural validator as proof. Preserve original audio payload on visual-only revisions; re-run gates for changed design. Reject unmotivated duplicate templates, even if each render has unique file bytes.

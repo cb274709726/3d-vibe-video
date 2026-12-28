@@ -1,4 +1,4 @@
 interface:
   display_name: "3D Vibe 视频"
-  short_description: "3D explainer videos, cinematic direction, native typography and frame-exact editing"
-  default_prompt: "Use $3d-vibe-video to turn my script into a source-grounded 16:9 3D knowledge explainer with natural narration, accurate objects, expressive 3D character actions, native 3D text, music, sound effects and large mobile-readable subtitles."
+  short_description: "H3与三维知识视频、真实证据截图、分镜、口播、节奏设计和逐帧审片"
+  default_prompt: "用 $3d-vibe-video 把我的文案做成有资料依据的横屏三维解说，统筹人物动作、运镜、立体字、口播、声音和切镜，执行文案/TTS/分镜生成前门禁，预先设计语速语气、停顿和全片镜头去重，为重要物体执行几何/材质/微观/光照/运动联动五层门禁，纯代码CG优先原生60fps，复杂人物自然场景优先H3，插入与事实相符的真实新闻/原文件/图表截图（不使用普通照片贴图），利用节奏落差突出重点，检查字幕和成片。"

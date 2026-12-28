@@ -1,0 +1,434 @@
+{
+  "illustrative": true,
+  "fps": 60,
+  "brief": {
+    "audience": "刚接触成本概念的普通观众",
+    "goal": "用假设模型解释固定成本如何分摊",
+    "target_seconds": 16.5,
+    "style": "深色现代3D、精确几何与自然运镜",
+    "language": "普通话",
+    "target_cps": 4.8
+  },
+  "sources": [],
+  "outline": [
+    {
+      "id": "O01",
+      "chapter": "A",
+      "intent": "建立固定成本含义",
+      "new_info": "设备成本不跟单件产量一起变化",
+      "visual_idea": "真实感设备挨个组装，展示固定投入",
+      "claim_type": "example",
+      "source_ids": [],
+      "kind": "statement",
+      "visual_family": "equipment-installation",
+      "visual_variant": "工业厂房：零件落位并组装到设备底座",
+      "delivery_intent": "自然陈述，不刻意拖长",
+      "pause_intent": "普通解释保持自然气口",
+      "asset_ids": [
+        "A01"
+      ]
+    },
+    {
+      "id": "O02",
+      "chapter": "A",
+      "intent": "提出产量与单件成本的问题",
+      "new_info": "观众先想答案，不提前显示结果",
+      "visual_idea": "俯拍不同规模的空生产托盘，思考时保留机械微动",
+      "claim_type": "example",
+      "source_ids": [],
+      "kind": "question",
+      "visual_family": "capacity-trays",
+      "visual_variant": "生产统计台：移动托盘对齐，等待结论",
+      "delivery_intent": "真诚发问，留出猜测空间",
+      "pause_intent": "观众需要先想答案",
+      "asset_ids": [
+        "A02"
+      ]
+    },
+    {
+      "id": "O03",
+      "chapter": "A",
+      "intent": "揭晓固定成本分摊关系",
+      "new_info": "相同固定成本由更多产品分摊",
+      "visual_idea": "三维筹码分流到更多成品，露出结论",
+      "claim_type": "example",
+      "source_ids": [],
+      "kind": "reveal",
+      "visual_family": "cost-allocation",
+      "visual_variant": "筹码分流立体机构：筹码进入更多分流槽，单件筹码减少",
+      "delivery_intent": "清晰揭晓结论，关键词有力",
+      "pause_intent": "等观众理解条件再释放结论",
+      "asset_ids": [
+        "A03"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "B01",
+      "outline_id": "O01",
+      "text": "同一套设备，每年要付固定成本。",
+      "kind": "statement",
+      "delivery": {
+        "target_cps": 4.8,
+        "tone": "自然陈述，不刻意拖长",
+        "stress": "固定成本"
+      },
+      "pause": {
+        "kind": "none",
+        "target_seconds": 0,
+        "reason": "普通解释保持自然气口"
+      },
+      "caption_chunks": [
+        "同一套设备，",
+        "每年要付固定成本。"
+      ],
+      "frames": 270,
+      "voice": {
+        "audio_ref": "illustrative://B01.wav",
+        "start": 0.1,
+        "end": 3.8,
+        "ordinary_cps": 4.8,
+        "measured_review": "示例：实际项目应用实测音频与试听记录替代",
+        "text_verified": true
+      },
+      "captions": [
+        [
+          0.1,
+          1.6,
+          "同一套设备，"
+        ],
+        [
+          1.6,
+          3.8,
+          "每年要付固定成本。"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "S01",
+          "start_frame": 0,
+          "end_frame": 270,
+          "family": "equipment-installation",
+          "set": "工业厂房",
+          "subject": "固定设备总成",
+          "action": "零件落位并组装到设备底座",
+          "angle": "中景侧视",
+          "movement": "横向跟拍",
+          "mode": "cgi",
+          "new_info": "展示设备只有一套",
+          "continuity": "设备安装完成，镜头从机器退出",
+          "subtitle_safe": true,
+          "source_ids": [],
+          "asset_ids": [
+            "A01"
+          ],
+          "render_plan": {
+            "route_reason": "精确几何与数量、材质和机械联动均可由代码直接计算，不需 H3",
+            "cgi_sampling": "direct",
+            "cgi_fps": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "outline_id": "O02",
+      "text": "产量增加以后，每件产品会更便宜吗？",
+      "kind": "question",
+      "delivery": {
+        "target_cps": 4.8,
+        "tone": "真诚发问，留出猜测空间",
+        "stress": "更便宜",
+        "question_ending": "便宜吗？",
+        "question_contour": "自然疑问尾音上扬，不机械改变字调"
+      },
+      "pause": {
+        "kind": "thought",
+        "after": "产量增加以后，每件产品会更便宜吗？",
+        "target_seconds": 0.72,
+        "layers": [
+          "sound",
+          "cut"
+        ],
+        "continues": "机台微动与环境声",
+        "release": "答案句起音时转向成本分摊动画",
+        "recover": "恢复普通叙述基准",
+        "reason": "观众需要先想答案",
+        "no_spoiler": true,
+        "observed_start": 3.76,
+        "observed_end": 4.48
+      },
+      "caption_chunks": [
+        "产量增加以后，",
+        "每件产品会更便宜吗？"
+      ],
+      "frames": 300,
+      "voice": {
+        "audio_ref": "illustrative://B02.wav",
+        "start": 0.1,
+        "end": 3.76,
+        "ordinary_cps": 4.8,
+        "measured_review": "示例：正常速度听感疑问明确",
+        "text_verified": true
+      },
+      "captions": [
+        [
+          0.1,
+          1.65,
+          "产量增加以后，"
+        ],
+        [
+          1.65,
+          4.48,
+          "每件产品会更便宜吗？"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "S02",
+          "start_frame": 0,
+          "end_frame": 300,
+          "family": "capacity-trays",
+          "set": "生产统计台",
+          "subject": "两组不同容量的空托盘",
+          "action": "移动托盘对齐，等待结论",
+          "angle": "俯视全景",
+          "movement": "慢慢下降并保持",
+          "mode": "cgi",
+          "new_info": "引导思考数量差异，尚未揭晓价格",
+          "continuity": "保留托盘位置与移动方向",
+          "subtitle_safe": true,
+          "source_ids": [],
+          "asset_ids": [
+            "A02"
+          ],
+          "render_plan": {
+            "route_reason": "精确几何与数量、材质和机械联动均可由代码直接计算，不需 H3",
+            "cgi_sampling": "direct",
+            "cgi_fps": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "outline_id": "O03",
+      "text": "固定成本不变，产量增加。每件产品分摊的成本就会下降。",
+      "kind": "reveal",
+      "delivery": {
+        "target_cps": 4.8,
+        "tone": "清晰揭晓结论，关键词有力",
+        "stress": "分摊的成本就会下降"
+      },
+      "pause": {
+        "kind": "reveal",
+        "after": "固定成本不变，产量增加。",
+        "target_seconds": 1,
+        "layers": [
+          "action",
+          "sound",
+          "cut"
+        ],
+        "continues": "光线扫过停住的筹码，环境声保留",
+        "release": "在每件产品分摊时启动分流",
+        "recover": "筹码分摊后恢复常规镜头速度",
+        "reason": "等观众理解条件再释放结论",
+        "no_spoiler": true,
+        "observed_start": 2.8,
+        "observed_end": 3.8
+      },
+      "caption_chunks": [
+        "固定成本不变，产量增加。",
+        "每件产品分摊的成本就会下降。"
+      ],
+      "frames": 420,
+      "voice": {
+        "audio_ref": "illustrative://B03.wav",
+        "start": 0.1,
+        "end": 6.8,
+        "ordinary_cps": 4.8,
+        "measured_review": "示例：对照实际语音与声画释放预检",
+        "text_verified": true
+      },
+      "captions": [
+        [
+          0.1,
+          3.8,
+          "固定成本不变，产量增加。"
+        ],
+        [
+          3.8,
+          6.8,
+          "每件产品分摊的成本就会下降。"
+        ]
+      ],
+      "visuals": [
+        {
+          "id": "S03",
+          "start_frame": 0,
+          "end_frame": 420,
+          "family": "cost-allocation",
+          "set": "筹码分流立体机构",
+          "subject": "固定数量筹码与不同数量成品",
+          "action": "筹码进入更多分流槽，单件筹码减少",
+          "angle": "微距到斜侧景",
+          "movement": "沿分流槽跟拍",
+          "mode": "cgi",
+          "new_info": "显示成本分摊而不是价格预测",
+          "continuity": "与上一组托盘保持运动方向，结论时才分流",
+          "subtitle_safe": true,
+          "source_ids": [],
+          "asset_ids": [
+            "A03"
+          ],
+          "render_plan": {
+            "route_reason": "精确几何与数量、材质和机械联动均可由代码直接计算，不需 H3",
+            "cgi_sampling": "direct",
+            "cgi_fps": 60
+          }
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "ordinary_voice": {
+      "status": "pass",
+      "ref": "illustrative://ordinary.mp3",
+      "observed": "示例：普通基准速度自然，不拖慢"
+    },
+    "question_voice": {
+      "status": "pass",
+      "ref": "illustrative://question.mp3",
+      "observed": "示例：真实疑问轮廓和间隙"
+    },
+    "visual_variety": {
+      "status": "pass",
+      "ref": "illustrative://contact-sheet.png",
+      "observed": "示例：三种视觉家族、机位、动作各自有新信息"
+    },
+    "motion_sample": {
+      "status": "pass",
+      "ref": "illustrative://motion.mp4",
+      "observed": "示例：字幕无遮挡、连续动作真实发生"
+    },
+    "impact_sample": {
+      "status": "pass",
+      "ref": "illustrative://reveal.mp4",
+      "observed": "示例：揭晓后释放，声画落点一致"
+    }
+  },
+  "script_text": "同一套设备，每年要付固定成本。产量增加以后，每件产品会更便宜吗？固定成本不变，产量增加。每件产品分摊的成本就会下降。",
+  "asset_design": {
+    "assets": [
+      {
+        "id": "A01",
+        "name": "独立组装设备",
+        "narrative_role": "表现固定设备投入",
+        "reference": "原创概念设计（本例为虚构示意）",
+        "reference_traits": "示例：比例、分件形状、材质区别与动作关系",
+        "accuracy": "concept",
+        "layers": {
+          "geometry": "分件、倒角、安装位置和缝隙",
+          "material": "钢制外壳与漆膜、铜线和塑料隔离",
+          "micro_detail": "钢材拉丝、刻字、螺丝纹理附着本体",
+          "lighting": "矩形面光源、轮廓与接触阴影",
+          "motion_link": "部件沿装配路径落位，接触间隙光影随进度降低"
+        },
+        "scale_adaptation": "贴图过滤并根据屏幕覆盖范围衰减高频法线，保留轮廓和信息",
+        "motion_dependencies": "用统一的秒时间参数驱动部件、形变、接触阴影与释放节奏",
+        "truth_boundary": "概念 CG 并非实测数据或设备的实际工程图",
+        "sample_review": {
+          "status": "pass",
+          "ref": "illustrative://sample.mp4",
+          "near_or_max_scale": "示例：近景检查倒角、表面和文字",
+          "wide_or_min_scale": "示例：远景纹理逐渐淡出，轮廓可辨",
+          "motion_and_contact": "示例：检查结构连接、动作与接触一致",
+          "light_and_detail": "示例：材质高光区分，不出现黑块和闪烁",
+          "truth_and_consistency": "示例：明确概念示意，资料和动作匹配"
+        },
+        "final_review": {
+          "status": "pass",
+          "ref": "illustrative://final.mp4",
+          "near_or_max_scale": "示例：近景检查倒角、表面和文字",
+          "wide_or_min_scale": "示例：远景纹理逐渐淡出，轮廓可辨",
+          "motion_and_contact": "示例：检查结构连接、动作与接触一致",
+          "light_and_detail": "示例：材质高光区分，不出现黑块和闪烁",
+          "truth_and_consistency": "示例：明确概念示意，资料和动作匹配"
+        }
+      },
+      {
+        "id": "A02",
+        "name": "产量托盘",
+        "narrative_role": "表现产出规模不同",
+        "reference": "原创概念设计（本例为虚构示意）",
+        "reference_traits": "示例：比例、分件形状、材质区别与动作关系",
+        "accuracy": "concept",
+        "layers": {
+          "geometry": "两个真实厚度、可对齐托盘与分隔格",
+          "material": "金属托盘和陶瓷工件粗糙度不同",
+          "micro_detail": "表面加工纹和边缘细划痕",
+          "lighting": "柔光和轮廓照明，清楚分辨两组",
+          "motion_link": "托盘移动带动接触影，发问时保持微动"
+        },
+        "scale_adaptation": "贴图过滤并根据屏幕覆盖范围衰减高频法线，保留轮廓和信息",
+        "motion_dependencies": "用统一的秒时间参数驱动部件、形变、接触阴影与释放节奏",
+        "truth_boundary": "概念 CG 并非实测数据或设备的实际工程图",
+        "sample_review": {
+          "status": "pass",
+          "ref": "illustrative://sample.mp4",
+          "near_or_max_scale": "示例：近景检查倒角、表面和文字",
+          "wide_or_min_scale": "示例：远景纹理逐渐淡出，轮廓可辨",
+          "motion_and_contact": "示例：检查结构连接、动作与接触一致",
+          "light_and_detail": "示例：材质高光区分，不出现黑块和闪烁",
+          "truth_and_consistency": "示例：明确概念示意，资料和动作匹配"
+        },
+        "final_review": {
+          "status": "pass",
+          "ref": "illustrative://final.mp4",
+          "near_or_max_scale": "示例：近景检查倒角、表面和文字",
+          "wide_or_min_scale": "示例：远景纹理逐渐淡出，轮廓可辨",
+          "motion_and_contact": "示例：检查结构连接、动作与接触一致",
+          "light_and_detail": "示例：材质高光区分，不出现黑块和闪烁",
+          "truth_and_consistency": "示例：明确概念示意，资料和动作匹配"
+        }
+      },
+      {
+        "id": "A03",
+        "name": "分流槽与筹码",
+        "narrative_role": "解释固定总成本分流",
+        "reference": "原创概念设计（本例为虚构示意）",
+        "reference_traits": "示例：比例、分件形状、材质区别与动作关系",
+        "accuracy": "concept",
+        "layers": {
+          "geometry": "确定数量的立体筹码与分流槽",
+          "material": "金属筹码、台面与磨砂轨道",
+          "micro_detail": "筹码刻印、槽的边缘微纹理",
+          "lighting": "光源展示筹码数量与路线",
+          "motion_link": "筹码随槽运动，抵达受控落点再揭晓数量"
+        },
+        "scale_adaptation": "贴图过滤并根据屏幕覆盖范围衰减高频法线，保留轮廓和信息",
+        "motion_dependencies": "用统一的秒时间参数驱动部件、形变、接触阴影与释放节奏",
+        "truth_boundary": "概念 CG 并非实测数据或设备的实际工程图",
+        "sample_review": {
+          "status": "pass",
+          "ref": "illustrative://sample.mp4",
+          "near_or_max_scale": "示例：近景检查倒角、表面和文字",
+          "wide_or_min_scale": "示例：远景纹理逐渐淡出，轮廓可辨",
+          "motion_and_contact": "示例：检查结构连接、动作与接触一致",
+          "light_and_detail": "示例：材质高光区分，不出现黑块和闪烁",
+          "truth_and_consistency": "示例：明确概念示意，资料和动作匹配"
+        },
+        "final_review": {
+          "status": "pass",
+          "ref": "illustrative://final.mp4",
+          "near_or_max_scale": "示例：近景检查倒角、表面和文字",
+          "wide_or_min_scale": "示例：远景纹理逐渐淡出，轮廓可辨",
+          "motion_and_contact": "示例：检查结构连接、动作与接触一致",
+          "light_and_detail": "示例：材质高光区分，不出现黑块和闪烁",
+          "truth_and_consistency": "示例：明确概念示意，资料和动作匹配"
+        }
+      }
+    ]
+  }
+}

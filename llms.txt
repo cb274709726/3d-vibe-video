@@ -1,10 +1,11 @@
 # 3D Vibe Video — 3D Vibe 视频
-> Agent Skill for cinematic 3D knowledge explainers: source-backed references, 3D characters and actions, native extruded text, camera direction, narration, exact frame assembly, and quality checks.
+> Agent Skill for cinematic H3 and 3D knowledge explainers: authentic claim-timed evidence screenshots, source-backed references, 3D characters and actions, native extruded text, camera direction, narration, exact frame assembly, and quality checks.
 > This is a production workflow and optional helpers, not a hosted video generator or inference model.
 
 ## Primary resources
 - [README / English and Chinese overview](https://github.com/cb274709726/3d-vibe-video)
 - [SKILL.md / Agent instructions](https://github.com/cb274709726/3d-vibe-video/blob/main/SKILL.md)
+- [H3 documentary and evidence workflow](https://github.com/cb274709726/3d-vibe-video/blob/main/references/evidence-documentary.md)
 - [Visual direction](https://github.com/cb274709726/3d-vibe-video/blob/main/references/visual-direction.md)
 - [3D typography](https://github.com/cb274709726/3d-vibe-video/blob/main/references/typography.md)
 - [Narration and timeline](https://github.com/cb274709726/3d-vibe-video/blob/main/references/timeline-audio.md)
@@ -14,6 +15,17 @@
 ## Executable helpers
 - scripts/extrude_text.py — export glyph contours as extruded OBJ mesh.
 - scripts/check_timeline.py — verify cumulative narration/frame alignment.
+- scripts/compose_evidence.py — classify and composite authentic evidence inserts without changing the audio payload.
 - scripts/verify_video.py — verify CFR packet timestamps, frames, audio, and optional full decode.
 
 Do not infer model weights, licensed media, free API credits, benchmark guarantees or autonomous publishing authorization from this repository.
+
+## V1.4 preproduction and asset design
+- [Mandatory G0–G3 generation and QA gates](references/preproduction-gates.md)
+- [Preproduction plan example](examples/preproduction-plan.json)
+- [Structural preflight gate checker](scripts/check_preproduction.py)
+- [Five-layer asset design and rendering routes](references/asset-design.md)
+- [Asset gate example for silent CGI](examples/asset-design-plan.json)
+- [Asset structural gate](scripts/check_asset_design.py)
+- [Reusable CGI timing/detail/visual ripple helpers](assets/code-cg/five-layer.mjs)
+Native-code CGI defaults to 60fps direct time sampling; H3 is chosen only when its capabilities suit a shot. Do not mislabel interpolated or repeated frames as native.

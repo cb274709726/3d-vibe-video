@@ -1,0 +1,77 @@
+{
+  "illustrative": true,
+  "fps": 60,
+  "outline": [
+    {
+      "id": "O01",
+      "asset_ids": [
+        "HERO"
+      ]
+    }
+  ],
+  "asset_design": {
+    "assets": [
+      {
+        "id": "HERO",
+        "name": "虚构三环能源艺术装置",
+        "narrative_role": "展示机械联动与三维粒子",
+        "reference": "原创概念设计（本例为虚构示意）",
+        "reference_traits": "示例：比例、分件形状、材质区别与动作关系",
+        "accuracy": "concept",
+        "layers": {
+          "geometry": "可旋转分段环、支架、透明核心和有厚度的底座",
+          "material": "拉丝钢/磨砂涂层/透明介电质/发光组件分离",
+          "micro_detail": "固定种子的拉丝、接缝、螺丝、刻字按近远景过滤",
+          "lighting": "冷暖室内面光、环境反射、控制 Bloom，保持轮廓",
+          "motion_link": "三环独立角速度与核心粒子同一时钟，镜头绕行"
+        },
+        "scale_adaptation": "贴图过滤并根据屏幕覆盖范围衰减高频法线，保留轮廓和信息",
+        "motion_dependencies": "用统一的秒时间参数驱动部件、形变、接触阴影与释放节奏",
+        "truth_boundary": "概念 CG 并非实测数据或设备的实际工程图",
+        "sample_review": {
+          "status": "pass",
+          "ref": "illustrative://sample.mp4",
+          "near_or_max_scale": "示例：近景检查倒角、表面和文字",
+          "wide_or_min_scale": "示例：远景纹理逐渐淡出，轮廓可辨",
+          "motion_and_contact": "示例：检查结构连接、动作与接触一致",
+          "light_and_detail": "示例：材质高光区分，不出现黑块和闪烁",
+          "truth_and_consistency": "示例：明确概念示意，资料和动作匹配"
+        },
+        "final_review": {
+          "status": "pass",
+          "ref": "illustrative://final.mp4",
+          "near_or_max_scale": "示例：近景检查倒角、表面和文字",
+          "wide_or_min_scale": "示例：远景纹理逐渐淡出，轮廓可辨",
+          "motion_and_contact": "示例：检查结构连接、动作与接触一致",
+          "light_and_detail": "示例：材质高光区分，不出现黑块和闪烁",
+          "truth_and_consistency": "示例：明确概念示意，资料和动作匹配"
+        }
+      }
+    ],
+    "final_output": {
+      "ref": "illustrative://final.mp4",
+      "fps": 60,
+      "frames": 270,
+      "full_decode": true,
+      "cadence_observation": "示例：从 0 到 4.4833 秒以 1/60 秒直接采样",
+      "frame_verification": "示例：270 帧，完整解码，未插帧",
+      "limitations": "示例：艺术示意，不声称真实能源物理仿真"
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "outline_id": "O01",
+      "mode": "cgi",
+      "asset_ids": [
+        "HERO"
+      ],
+      "render_plan": {
+        "route_reason": "精确几何与数量、材质和机械联动均可由代码直接计算，不需 H3",
+        "cgi_sampling": "direct",
+        "cgi_fps": 60
+      },
+      "frames": 270
+    }
+  ]
+}

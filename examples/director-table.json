@@ -3,6 +3,20 @@
   "illustrative": true,
   "fps": 24,
   "aspect_ratio": "16:9",
+  "rhythm_cues": [
+    {
+      "anchor": "S02 · rapid iteration → different time scales",
+      "pause_layers": ["action", "sound"],
+      "motion": "Establish several ticks, hold the hand briefly, then restart as the processor layers separate once and settle.",
+      "cuts": "Stay on the dial through the pause. Match the moving hand to the first opening layer at release.",
+      "camera": "Ease the macro glide through the hold, then follow the layer into a short orbit.",
+      "voice": "Read the first phrase briskly. Give the contrast room and keep the full qualification audible.",
+      "sound": "Drop only the ticking. Bring back one tick on release and let the mechanical sound decay under the voice.",
+      "continues": "Room tone and the moving highlight from the macro glide.",
+      "impact": "The first click reveals the processor layers. Show the comparison label only when the objects appear together later.",
+      "timing": {"hold_start": 320, "release": 334, "impact": 334, "recover": 365}
+    }
+  ],
   "shots": [
     {
       "id": "S01",
